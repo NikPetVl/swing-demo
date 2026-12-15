@@ -32,5 +32,5 @@ dependencies {
     testImplementation 'junit:junit:4.11'
 }
 launch4j{
-    mainClass = 'SwingDemo'
+    mainClassName = 'SwingDemo'
 }
